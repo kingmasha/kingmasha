@@ -1,6 +1,6 @@
 <div align="center">
-
-# `Offensive Security` × `Applied AI`
+  <img src="https://raw.githubusercontent.com/kingmasha/assets/main/scannerbanner.svg" alt="Offensive Security × Applied AI" width="100%">
+</div>
 
 **Pentester · IT Developer · AI Engineer** — building the bridge between the two.
 
