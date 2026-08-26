@@ -1,8 +1,4 @@
 <div align="center">
-  <img src="assets/sannerbanner.svg" alt="Offensive Security × Applied AI" width="100%">
-</div>
-
-<div align="center">
 
 # `Offensive Security` × `Applied AI`
 
