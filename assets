@@ -1,0 +1,82 @@
+<svg viewBox="0 0 860 150" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Offensive Security x Applied AI">
+  <defs>
+    <!-- rounded panel clip so the scan glow never spills past the corners -->
+    <clipPath id="panel">
+      <rect x="1" y="1" width="858" height="148" rx="16" ry="16"/>
+    </clipPath>
+
+    <!-- horizontal falloff for the moving scan glow -->
+    <linearGradient id="scanGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0"    stop-color="#5EEAD4" stop-opacity="0"/>
+      <stop offset="0.5"  stop-color="#5EEAD4" stop-opacity="0.28"/>
+      <stop offset="0.82" stop-color="#5EEAD4" stop-opacity="0.55"/>
+      <stop offset="1"    stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- faint vertical vignette on the panel -->
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1621"/>
+      <stop offset="1" stop-color="#0B0F16"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#panel)">
+    <!-- base panel -->
+    <rect x="0" y="0" width="860" height="150" fill="url(#bg)"/>
+
+    <!-- subtle CRT scanlines -->
+    <g fill="#5EEAD4" opacity="0.035">
+      <rect x="0" y="14"  width="860" height="1"/>
+      <rect x="0" y="34"  width="860" height="1"/>
+      <rect x="0" y="54"  width="860" height="1"/>
+      <rect x="0" y="74"  width="860" height="1"/>
+      <rect x="0" y="94"  width="860" height="1"/>
+      <rect x="0" y="114" width="860" height="1"/>
+      <rect x="0" y="134" width="860" height="1"/>
+    </g>
+
+    <!-- title block -->
+    <text x="40" y="70" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="30" font-weight="700" letter-spacing="1.5" fill="#E6FBF6">OFFENSIVE
+      <tspan fill="#5EEAD4"> SECURITY</tspan>
+    </text>
+    <text x="40" y="104" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="30" font-weight="700" letter-spacing="1.5" fill="#E6FBF6">&#215;
+      <tspan fill="#5EEAD4"> APPLIED&#160;AI</tspan>
+    </text>
+    <text x="42" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="12.5" letter-spacing="3" fill="#6B7F7B">PENTESTER &#183; IT DEVELOPER &#183; AI ENGINEER</text>
+
+    <!-- corner status: blinking dot + label -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <circle cx="726" cy="30" r="4" fill="#D4AF37">
+        <animate attributeName="opacity" values="1;0.15;1" dur="1.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="740" y="34" font-size="12" letter-spacing="2" fill="#D4AF37">LIVE&#160;SCAN</text>
+    </g>
+
+    <!-- top / bottom rails -->
+    <rect x="20" y="8"   width="820" height="1.5" fill="#134E4A"/>
+    <rect x="20" y="141" width="820" height="1.5" fill="#134E4A"/>
+
+    <!-- ── the scanner line: sweeps left to right, forever ── -->
+    <g>
+      <!-- wide soft glow -->
+      <rect x="-30" y="2" width="60" height="146" fill="url(#scanGlow)"/>
+      <!-- bright core line -->
+      <rect x="-1"  y="2" width="2"  height="146" fill="#8FF7E7" opacity="0.9"/>
+      <!-- leading edge accent -->
+      <rect x="1"   y="2" width="1"  height="146" fill="#D4AF37" opacity="0.6"/>
+
+      <animateTransform attributeName="transform" type="translate"
+                        values="-40 0; 900 0; 900 0"
+                        keyTimes="0; 0.82; 1"
+                        dur="3.6s" repeatCount="indefinite" calcMode="linear"/>
+    </g>
+
+    <!-- panel border on top of everything -->
+    <rect x="1" y="1" width="858" height="148" rx="16" ry="16"
+          fill="none" stroke="#1C3A38" stroke-width="1.5"/>
+  </g>
+</svg>
