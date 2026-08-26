@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./sannerbanner.svg" alt="Offensive Security × Applied AI" width="100%">
+  <img src="assets/sannerbanner.svg" alt="Offensive Security × Applied AI" width="100%">
 </div>
 
 <div align="center">
