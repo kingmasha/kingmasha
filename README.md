@@ -62,7 +62,6 @@ networking    : TCP/IP · Packet Tracer · Subnetting · IoT · Operating System
 
   IN PROGRESS / ROADMAP
 ! [~] CompTIA PenTest+
-! [~] CompTIA Security+
 ! [~] CompTIA CySA+
 ! [~] OSCP  ── on the way
 ```
