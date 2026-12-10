@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://raw.githubusercontent.com/kingmasha/assets/main/scannerbanner.svg" alt="Offensive Security × Applied AI" width="100%">
-</div>
-
 **Pentester · IT Developer · AI Engineer** — building the bridge between the two.
 
 ![Focus](https://img.shields.io/badge/focus-red_team_%2B_detection_engineering-0F766E?style=flat-square&labelColor=0D1117)
